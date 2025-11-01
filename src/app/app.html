@@ -1,0 +1,9 @@
+<app-header (menuToggle)="toggleSidebar()"></app-header>
+<div class="container">
+  <app-sidebar [class.open]="sidebarOpen"></app-sidebar>
+  <main class="content" (click)="sidebarOpen=false">
+    <h2>This is Dashboard</h2>
+    <div class="box"><p>Resize the windos to sidebar behavior.</p></div>
+    <app-footer></app-footer>
+  </main>
+</div>
